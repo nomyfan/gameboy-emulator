@@ -37,7 +37,7 @@
   "devDependencies": {
     "@iconify-json/ic": "^1.2.4",
     "@iconify/tailwind4": "^1.0.6",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/lodash.clonedeep": "^4.5.9",
     "@types/node": "^22.20.5",
     "@types/react": "^19.3.0",
@@ -47,7 +47,7 @@
     "lint-staged": "^15.5.2",
     "postcss": "^8.5.4",
     "shadcn": "^4.23.0",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.3.5",
     "vite-plugin-pwa": "^2.0.0",
